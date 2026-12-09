@@ -1,0 +1,14 @@
+{
+  "name": "checkpoint-3-recipes",
+  "version": "1.0.0",
+  "description": "Контрольная точка №3 - Модели Sequelize (тема: Рецепты)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "sequelize": "^6.37.8",
+    "sqlite3": "^6.0.1"
+  }
+}
