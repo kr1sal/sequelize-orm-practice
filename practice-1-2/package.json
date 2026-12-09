@@ -1,0 +1,14 @@
+{
+  "name": "sequelize-lab-1-2",
+  "version": "1.0.0",
+  "description": "Практическая работа 1.2 - Связи таблиц (Sequelize + SQLite)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "sequelize": "^6.37.8",
+    "sqlite3": "^6.0.1"
+  }
+}
